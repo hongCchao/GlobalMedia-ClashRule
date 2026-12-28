@@ -1,8 +1,9 @@
 # ADD-DIRECT
 payload:
-DOMAIN,cloudflare,DIRECT
-DOMAIN-SUFFIX,zconnect.cn,DIRECT
+DOMAIN,cloudflare
+DOMAIN-SUFFIX,zconnect.cn
 DOMAIN-SUFFIX,nf.video
+DOMAIN-SUFFIX,yhlxj.com
 DOMAIN,ptchdbits.co
 DOMAIN,hdhome.org
 DOMAIN-SUFFIX,todesk.com
@@ -11,9 +12,6 @@ DOMAIN-SUFFIX,wcc.best
 DOMAIN-SUFFIX,6655.la
 DOMAIN-SUFFIX,bili.rip
 DOMAIN-SUFFIX,as174.com
-DOMAIN-KEYWORD,hongchao
-DOMAIN-KEYWORD,mambatv
-DOMAIN-KEYWORD,115cdn
 DOMAIN-SUFFIX,yoozb.live
 DOMAIN-SUFFIX,iscas.ac.cn
 DOMAIN-SUFFIX,aliyuncs.com
@@ -24,3 +22,7 @@ DOMAIN-SUFFIX,kwimgs.com
 DOMAIN-SUFFIX,airbnb.com
 DOMAIN-SUFFIX,hdsky.me
 DOMAIN-SUFFIX,m-team.cc
+DOMAIN-SUFFIX,zmpt.cc
+DOMAIN-KEYWORD,hongchao
+DOMAIN-KEYWORD,mambatv
+DOMAIN-KEYWORD,115cdn
